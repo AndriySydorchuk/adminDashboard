@@ -85,5 +85,79 @@ html, body {
 }
 
 .main {
-    padding: 0px 100px;
+    padding: 40px 100px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
+}
+
+.projects-article {
+    grid-row: 1/3;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 30px repeat(3, 1fr);
+    gap: 32px;
+}
+
+.projects-title {
+    grid-column: 1/3;
+}
+
+.projects-article .card {
+    width: 300px;
+    padding: 32px 16px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 30px 1fr 30px;
+}
+
+.projects-article .card-title {
+    grid-column: 1/3;
+}
+
+.projects-article .card-text {
+    grid-column: 1/3;
+}
+
+.projects-article .card-action {
+    grid-column: 2/3;
+    margin-top: 6px;
+}
+
+.announcements-article {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 30px repeat(3, 1fr);
+}
+
+.announcements-article .card {
+    padding: 32px 16px;
+}
+
+.trending-article {
+    grid-column: 2/3;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 30px repeat(4, 1fr);
+}
+
+.trending-article .card {
+    padding: 32px 16px;
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    grid-template-rows: 1fr 1fr;
+    align-items: center;
+}
+
+.trending-article .card-img {
+    grid-row: 1/3;
+}
+
+.article-title {
+    font-weight: bold;  
+}
+
+.card-title {
+    font-weight: bold;
 }
