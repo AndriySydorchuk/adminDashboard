@@ -176,6 +176,8 @@ html, body {
     grid-template-columns: 2fr 1fr;
     grid-template-rows: 1fr 1fr;
     gap: 20px;
+    background-color: rgba(211, 211, 211, 0.363);
+    z-index: -1;
 }
 
 .projects-article {
@@ -191,11 +193,28 @@ html, body {
 }
 
 .projects-article .card {
-    width: 300px;
+    width: 420px;
     padding: 32px 16px;
     display: grid;
     grid-template-columns: 2fr 1fr;
     grid-template-rows: 30px 1fr 30px;
+    background-color: #fff;
+    padding: 30px;
+    box-shadow: 2px 2px 4px #00000034;
+    border-radius: 15px;
+    padding-left: 50px;
+    position: relative;
+}
+
+.projects-article .card::before {
+    content: '';
+    width: 10px;
+    height: 100%;
+    background-color: orange;
+    position: absolute;
+    left: 0;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
 }
 
 .projects-article .card-title {
@@ -209,6 +228,16 @@ html, body {
 .projects-article .card-action {
     grid-column: 2/3;
     margin-top: 6px;
+}
+
+.card-action {
+    display: flex;
+    gap: 20px;
+}
+
+.card-action svg {
+    height: 25px;
+    width: 25px;
 }
 
 .announcements-article {
@@ -241,9 +270,11 @@ html, body {
 }
 
 .article-title {
-    font-weight: bold;  
+    font-weight: bold; 
+    font-size: 22px; 
 }
 
 .card-title {
     font-weight: bold;
+    font-size: 18px;
 }
