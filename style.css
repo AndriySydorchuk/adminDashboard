@@ -76,6 +76,35 @@ html, body {
     flex-direction: column;
     gap: 40px;
     padding: 20px;
+    background-color: rgb(58, 127, 231);
+    color: #fff;
+    box-shadow: 2px 0px 4px #00000067;
+}
+
+.sidebar svg {
+    height: 40px;
+    width: 40px;
+}
+
+.dash-title {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.dash-title svg {
+    width: 80px;
+    height: 80px;
+}
+
+.section-list-item,
+.other-list-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-weight: bold;
 }
 
 .sidebar ul {
