@@ -174,7 +174,7 @@ html, body {
     padding: 40px 100px;
     display: grid;
     grid-template-columns: 2fr 1fr;
-    grid-template-rows: 1fr 1fr;
+    grid-template-rows: 1fr 2fr;
     gap: 20px;
     background-color: rgba(211, 211, 211, 0.363);
     z-index: -1;
