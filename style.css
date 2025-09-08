@@ -261,11 +261,18 @@ html, body {
     border-bottom: 0;
 }
 
-.trending-article {
+.trending-card-container {
     grid-column: 2/3;
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: 30px repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    background-color: #fff;
+    margin-top: 32px;
+    width: 400px;
+    border-radius: 15px;   
+    box-shadow: 2px 2px 4px #00000034;
+    gap: 20px;
+    padding: 16px 32px;
 }
 
 .trending-article .card {
@@ -274,6 +281,7 @@ html, body {
     grid-template-columns: 50px 1fr;
     grid-template-rows: 1fr 1fr;
     align-items: center;
+    gap: 10px;
 }
 
 .trending-article .card-img {
