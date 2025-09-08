@@ -240,14 +240,25 @@ html, body {
     width: 25px;
 }
 
-.announcements-article {
+.announcements-card-container {
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: 30px repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    background-color: #fff;
+    margin-top: 32px;
+    padding: 32px;
+    width: 400px;
+    border-radius: 15px;   
+    box-shadow: 2px 2px 4px #00000034;
+    gap: 20px;
 }
 
-.announcements-article .card {
-    padding: 32px 16px;
+.announcements-card-container .card {
+    border-bottom: 1px solid lightgray;
+}
+
+.announcements-card-container .card:last-child {
+    border-bottom: 0;
 }
 
 .trending-article {
